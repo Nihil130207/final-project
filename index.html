@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Holiday Planner</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="bg-primary text-white p-3 mb-4">
+        <div class="container">
+            <h1>✈️ Holiday Planner</h1>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="row">
+            
+            <div class="col-lg-5 mb-4">
+                
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-info text-white">
+                        <h4 class="mb-0"><i class="fas fa-map-marker-alt me-2"></i> 1. Destination & Activities</h4>
+                    </div>
+                    <div class="card-body">
+                        <div class="mb-3">
+                            <label for="destination-input" class="form-label">Search Destination (Beach, City, Mountains)</label>
+                            <input type="text" class="form-control" id="destination-input" placeholder="e.g., Paris, Himalayas, Goa">
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="transport-select" class="form-label">Select Transport</label>
+                            <select id="transport-select" class="form-select budget-item" data-cost="0">
+                                <option value="0" selected>Select</option>
+                                <option value="500">Flight ($500)</option>
+                                <option value="150">Train ($150)</option>
+                                <option value="50">Car Rental ($50)</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="accommodation-select" class="form-label">Select Accommodation</label>
+                            <select id="accommodation-select" class="form-select budget-item" data-cost="0">
+                                <option value="0" selected>Select</option>
+                                <option value="1000">Hotel (Luxury) ($1000)</option>
+                                <option value="500">B&B (Mid-range) ($500)</option>
+                                <option value="150">Hostel (Budget) ($150)</option>
+                            </select>
+                        </div>
+
+                        <h5 class="mt-4">Add Activity to Itinerary</h5>
+                        <div class="input-group mb-3">
+                            <input type="text" class="form-control" id="activity-name" placeholder="e.g., Sightseeing, Hiking">
+                            <input type="date" class="form-control" id="activity-date">
+                        </div>
+                        <div class="input-group mb-3">
+                            <input type="time" class="form-control" id="activity-time">
+                            <input type="number" class="form-control budget-item-input" id="activity-cost" placeholder="Est. Cost ($)" value="0">
+                        </div>
+                        <button class="btn btn-success w-100" id="add-activity-btn"><i class="fas fa-plus-circle me-2"></i> Add to Itinerary</button>
+
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="col-lg-7">
+
+                <div class="card shadow-sm mb-4">
+                    <div class="card-header bg-dark text-white">
+                        <h4 class="mb-0"><i class="fas fa-list-ul me-2"></i> 2. Trip Itinerary</h4>
+                    </div>
+                    <div class="card-body p-0">
+                        <ul class="list-group list-group-flush" id="itinerary-list">
+                            <li class="list-group-item text-muted text-center" id="itinerary-placeholder">No activities added yet.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card shadow-sm">
+                    <div class="card-header bg-warning text-dark">
+                        <h4 class="mb-0"><i class="fas fa-money-bill-wave me-2"></i> 3. Budget Tracker</h4>
+                    </div>
+                    <div class="card-body">
+                        <p>Transport Cost: <span id="transport-cost">$0</span></p>
+                        <p>Accommodation Cost: <span id="accommodation-cost">$0</span></p>
+                        <p>Activities Cost: <span id="activities-cost">$0</span></p>
+                        <hr>
+                        <h4 class="text-primary">Total Estimated Budget: <span id="total-budget">$0</span></h4>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>

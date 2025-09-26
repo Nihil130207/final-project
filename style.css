@@ -1,0 +1,32 @@
+body {
+    background-color: #f4f7f6;
+}
+
+.card-header {
+    font-weight: bold;
+}
+
+/* Style for itinerary items */
+#itinerary-list .list-group-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Style for the delete button */
+.delete-activity-btn {
+    color: #dc3545; /* Bootstrap danger color */
+    cursor: pointer;
+    font-size: 1.2rem;
+    transition: color 0.2s;
+}
+
+.delete-activity-btn:hover {
+    color: #a51c30;
+}
+
+/* Budget Total Highlight */
+#total-budget {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
